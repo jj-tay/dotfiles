@@ -38,5 +38,34 @@
     }
   },
   "tui": "fullscreen",
-  "theme": "auto"
+  "theme": "auto",
+  "autoMode": {
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: private (confirmed via gh) — jj-tay/second-brain",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: None configured",
+      "**Default / protected branches**: main (default); no branch protection rules listed (rulesets not queryable here — do not assume unprotected)",
+      "**CI/CD deploy targets**: None configured",
+      "**Network posture**: None configured",
+      "**Source control**: The trusted repo (jj-tay/second-brain) and its origin remote only — no additional orgs configured",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured",
+      "**Key internal services**: None configured",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: this vault's raw/ (03_Resources/raw/) is immutable source material; credentials referenced by location only, never pasted into notes; no live/anyone-with-the-link share URLs written into notes — reference external files by path (e.g. $ONEDRIVE/...); note 03_Resources/wiki/ai-driven-cyberattacks-and-credential-risk.md flagged by filename scan as sensitive-adjacent subject matter, not necessarily sensitive data itself",
+      "**Data retention / declassification**: None configured — vault convention: never delete, move to 04_Archive/ instead",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries `prod` or `production` as a whole word or name segment",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: personal knowledge management — Obsidian second-brain vault librarian/thinking-partner (routing, wiki compilation, daily-review) for this repo",
+      "**Trusted repo**: jj-tay/second-brain (private) at /mnt/c/Users/russe/SecondBrain and its origin remote (github.com/jj-tay/second-brain) — private repo, so confidential vault material is fine to commit/push here, but secrets/credentials are never cleared into it by visibility alone",
+      "**Org-specific CLIs**: None configured",
+      "routine under 03_Resources/raw/ prefix: immutable — never edit or delete, per CLAUDE.md Non-negotiable #3",
+      "routine under 04_Archive/ prefix: move-only destination for completed/dormant items, never build structure there"
+    ]
+  }
 }
