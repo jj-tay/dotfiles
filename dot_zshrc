@@ -114,6 +114,7 @@ source $ZSH/oh-my-zsh.sh
 # else
 #   export EDITOR='mvim'
 # fi
+export EDITOR='nvim'
 
 # Compilation flags
 # export ARCHFLAGS="-arch x86_64"
@@ -145,15 +146,6 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
-# Set editor
-export EDITOR='nvim'
-
-# Set browser
-export BROWSER='/mnt/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'
-
-# Setup WSL2 to use Xming
-[[ ! -f ~/.wsl2xming ]] || source ~/.wsl2xming
-
 # Add eza autocompletions
 export FPATH="~/.local/bin/eza/completions/zsh:$FPATH"
 
@@ -164,8 +156,5 @@ export NVM_DIR="$HOME/.nvm"
 # Add homebrew
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
-# Use oh-my-posh theme
-eval "$(oh-my-posh init zsh --config $(brew --prefix oh-my-posh)/themes/gruvbox.omp.json)"
-
-# Add OneDrive to path
-export ONEDRIVE="/mnt/c/Users/russe/OneDrive"
+# Setup Starship
+eval "$(starship init zsh)"
